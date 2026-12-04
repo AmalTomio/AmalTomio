@@ -1,5 +1,10 @@
 # 💫 About Me:
-Aspiring software developer currently pursuing a Bachelor’s degree in Information Technology, with a Diploma in Software Engineering. Passionate about front-end development and UI/UX design, with hands-on experience gained through academic projects and an industry internship. Eager to grow in a real-world development environment and contribute to meaningful projects.<br><br>I have working knowledge of HTML, CSS, JavaScript, Vue, Laravel, Git, Figma, MySQL, PHP, NuxtJS and C. I am currently learning React and NextJS also always open to exploring new technologies and stacks to expand my skills and stay adaptable in the fast-evolving tech landscape.<br><br>
+
+I’m a full-stack software developer based in Malaysia. I recently completed my Bachelor of Software Engineering with Honours studies at UniKL MIIT and hold a Diploma in Software Engineering (Software Testing).
+
+At ForceTech, I built features with Laravel, Next.js, React, TypeScript, and MySQL, including an OCR workflow that turns receipt uploads into editable claims and a dashboard that monitors APIs and background jobs. I enjoy building features end to end, from the interface and API to the database and tests.
+
+**Open to junior full-stack, frontend, and backend roles.**
 
 
 ## 🌐 Socials:
